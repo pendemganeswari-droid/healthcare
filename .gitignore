@@ -1,0 +1,20 @@
+# Python temporary files
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.venv/
+
+# Secret API keys
+.env
+
+# Private database files
+*.db
+*.sqlite3
+
+# VS Code settings
+.vscode/
+
+# Streamlit secrets
+.streamlit/secrets.toml
